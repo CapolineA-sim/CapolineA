@@ -39,7 +39,7 @@ Per toglierlo basta cancellare la cartella.
 - Windows 10 o 11 a 64 bit
 - Scheda video: compatibile con DirectX 12 (livello 12_0), con almeno 4 GB di memoria
 - Memoria: 8 GB di RAM
-- Spazio su disco: circa 400 MB liberi, contando lo zip (127 MB da scaricare)
+- Spazio su disco: circa 400 MB liberi, contando lo zip (123 MB da scaricare)
 
 Memoria e scheda video sono una stima prudente, non provata su un PC così. Per ora l'ho provato solo su Windows 11, con una Radeon RX 6700 XT e 16 GB di RAM. Su computer meno potenti non so ancora come va: se lo provi, fammelo sapere. Se va a scatti, abbassa la grafica in **Impostazioni > Schermo e suono**: alleggerisce il lavoro della scheda video, ma la memoria usata resta quasi uguale.
 
@@ -100,23 +100,25 @@ Li trovi anche nel gioco, in **Impostazioni > Comandi**. Con **H** apri il libre
 
 ## Qualcosa non va?
 
-Usa il pulsante **Segnala un problema** nel gioco, oppure scrivimelo nella sezione [Issues](../../issues) di questa pagina (serve un account GitHub gratuito) o nei commenti su YouTube. Mi aiuta sapere:
+Nel menu del gioco premi **Segnala un problema** e poi **Apri la pagina delle segnalazioni**, oppure vai alla sezione [Issues](../../issues) di questa pagina: serve un account GitHub gratuito. Se non ce l'hai, scrivimelo nei commenti su YouTube. Mi aiuta sapere:
 
 - che cosa stavi facendo e in quale stazione;
 - che computer e che scheda video hai;
 - la versione del gioco, scritta nel menu.
 
-Se il gioco si chiude da solo, è utile anche il file di log. Incolla questo indirizzo in Esplora file per trovarlo:
+Se il gioco si chiude da solo, è utile anche il registro: lo trovi con **Segnala un problema > Apri la cartella dei registri**. Se il gioco non parte, incolla questo indirizzo in Esplora file e apri la cartella `logs`:
 
 ```
 %APPDATA%\Godot\app_userdata\Capolinea
 ```
 
-Prima di pubblicarlo dacci un'occhiata: può contenere il nome utente del tuo PC.
+Il gioco non lo invia da solo: se vuoi, lo alleghi tu. Prima dacci un'occhiata, perché in qualche percorso può comparire il tuo nome utente di Windows.
 
 ## Privacy
 
-Il gioco non raccoglie e non invia dati, e per giocare non serve internet. I pulsanti per YouTube, GitHub e "Segnala un problema" aprono la pagina nel tuo browser, solo se li premi. Sul tuo computer salva solo le impostazioni, l'ultima frase mostrata nel menu e il log, nella cartella qui sopra.
+Il gioco non raccoglie e non invia dati, e per giocare non serve internet. I pulsanti **YouTube**, **GitHub** e **Apri la pagina delle segnalazioni** aprono il tuo browser, solo se li premi.
+
+Sul tuo computer salva solo le impostazioni, l'ultima frase mostrata nel menu e i registri, nella cartella qui sopra. Nei registri ci sono la versione del gioco, Windows, il processore, la memoria, la scheda video, lo schermo, la grafica scelta e gli errori.
 
 ## Cosa viene dopo
 
@@ -177,7 +179,7 @@ This is an alpha, so a test version: Line A from Battistini to Termini, 12 stati
 
 **Basic controls:** hold **A** to accelerate (when braking, press it twice: the lever stops at zero first), hold **D** to brake, **W** reverser forward, **S** reverser neutral, **P** doors, **E** stand up or sit down, **V** outside view, **T** flashlight (on foot), mouse wheel to zoom in or widen the view, **Esc** menu.
 
-The game collects and sends no data, and you don't need the internet to play. The YouTube, GitHub and report buttons open a page in your browser, only when you press them. Found a problem? Tell me in [Issues](../../issues), in English too.
+The game collects and sends no data, and you don't need the internet to play. The YouTube, GitHub and report page buttons open your browser, only when you press them. The game keeps log files on your PC with its version, your Windows version, hardware, screen, graphics settings and errors: they are never sent, and you choose whether to share them. Check them first, because some paths may include your Windows user name. Found a problem? Tell me in [Issues](../../issues), in English too.
 
 I'm a university student and I work on this in my spare time, using AI a lot. I can't promise regular or quick updates, but I care about it and keep going whenever I can.
 
