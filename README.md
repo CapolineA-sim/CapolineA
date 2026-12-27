@@ -51,6 +51,8 @@ La versione Android è in arrivo: per ora non c'è ancora niente da scaricare. H
 
 ## Come si comincia
 
+Dopo **Gioca**, la prima partenza proposta è **Manovra di Battistini**: inizi dai binari dietro la stazione e guidi verso Termini.
+
 La corsa comincia a piedi, fuori dal treno. Segui l'indicatore arancione fino alla cabina, siediti con **E** e sei ai comandi. Se scegli **In arrivo alla fermata dopo**, invece, parti già seduto.
 
 La manetta si ferma sullo zero: se stai frenando e vuoi ripartire, premi **A** due volte, la prima per arrivare a zero e la seconda per accelerare.
