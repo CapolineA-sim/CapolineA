@@ -6,7 +6,7 @@ CapolineA è un simulatore in cui guidi la metro di Roma.
 
 Ti metti in cabina, parti, ti fermi in stazione, apri e chiudi le porte. E se vuoi ti alzi e ti fai un giro sul treno o in banchina.
 
-**[Scarica l'alfa per Windows](../../releases/latest)** · [Guarda il trailer](https://www.youtube.com/watch?v=L66JuKmwcQg) · [Guarda il gameplay](https://www.youtube.com/watch?v=V3LprWIK10k) · [Canale YouTube](https://www.youtube.com/@matteo93206) · [English](#english)
+**[Scarica l'alfa per Windows](../../releases/latest)** · [Android: in arrivo](ANDROID.md) · [Guarda il trailer](https://www.youtube.com/watch?v=L66JuKmwcQg) · [Guarda il gameplay](https://www.youtube.com/watch?v=V3LprWIK10k) · [Canale YouTube](https://www.youtube.com/@matteo93206) · [English](#english)
 
 ## Cosa c'è per ora
 
@@ -23,7 +23,9 @@ Due cose da sapere: i semafori sono sempre verdi e le corse non si salvano, quin
 
 L'alfa è gratis.
 
-## Come si installa
+## Windows
+
+### Come si installa
 
 1. Vai alla pagina dell'[ultima versione](../../releases/latest).
 2. In fondo, sotto **Assets**, scarica **Capolinea-Alfa-0.1.1.zip**. Lascia stare i file "Source code": li aggiunge GitHub da solo e dentro non c'è il gioco.
@@ -43,6 +45,10 @@ Per toglierlo basta cancellare la cartella.
 
 Memoria e scheda video sono una stima prudente, non provata su un PC così. Per ora l'ho provato solo su Windows 11, con una Radeon RX 6700 XT e 16 GB di RAM. Su computer meno potenti non so ancora come va: se lo provi, fammelo sapere. Se va a scatti, abbassa la grafica in **Impostazioni > Schermo e suono**: alleggerisce il lavoro della scheda video, ma la memoria usata resta quasi uguale.
 
+## Android
+
+La versione Android è in arrivo: per ora non c'è ancora niente da scaricare. Ho già preparato una [guida per installarla](ANDROID.md), con gli avvisi di sicurezza che può mostrare il telefono e cosa fare. Quando esce la trovi solo qui.
+
 ## Come si comincia
 
 La corsa comincia a piedi, fuori dal treno. Segui l'indicatore arancione fino alla cabina, siediti con **E** e sei ai comandi. Se scegli **In arrivo alla fermata dopo**, invece, parti già seduto.
@@ -51,7 +57,7 @@ La manetta si ferma sullo zero: se stai frenando e vuoi ripartire, premi **A** d
 
 Prima del menu c'è un caricamento: sul mio PC dura circa 20 secondi.
 
-## Comandi
+## Comandi su Windows
 
 Li trovi anche nel gioco, in **Impostazioni > Comandi**. Con **H** apri il libretto di istruzioni.
 
@@ -174,6 +180,8 @@ This is an alpha, so a test version: Line A from Battistini to Termini, 12 stati
 1. Open the [latest release](../../releases/latest) and download **Capolinea-Alfa-0.1.1.zip** under **Assets**. Ignore the "Source code" files: GitHub adds them automatically and the game isn't in there.
 2. Right-click the zip and choose **Extract All**.
 3. Open **Capolinea.exe**. The game isn't digitally signed, so Windows may show a warning. If you downloaded it from this page, click **More info**, then **Run anyway**.
+
+**Android:** coming soon, there's nothing to download yet. The [installation guide](ANDROID.md#english) is ready.
 
 **Getting started:** you begin on foot, outside the train. Follow the orange marker to the cab and press **E** to sit down.
 
