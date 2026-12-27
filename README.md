@@ -6,7 +6,7 @@ CapolineA è un simulatore in cui guidi la metro di Roma.
 
 Ti metti in cabina, parti, ti fermi in stazione, apri e chiudi le porte. E se vuoi ti alzi e ti fai un giro sul treno o in banchina.
 
-**[Scarica l'alfa per Windows](../../releases/latest)** · [Android: in arrivo](ANDROID.md) · [Guarda il trailer](https://www.youtube.com/watch?v=L66JuKmwcQg) · [Guarda il gameplay](https://www.youtube.com/watch?v=V3LprWIK10k) · [Canale YouTube](https://www.youtube.com/@matteo93206) · [English](#english)
+**[Scarica l'alfa per Windows](../../releases)** · [Android: in arrivo](ANDROID.md) · [Guarda il trailer](https://www.youtube.com/watch?v=L66JuKmwcQg) · [Guarda il gameplay](https://www.youtube.com/watch?v=V3LprWIK10k) · [Canale YouTube](https://www.youtube.com/@matteo93206) · [English](#english)
 
 ## Cosa c'è per ora
 
@@ -27,10 +27,11 @@ L'alfa è gratis.
 
 ### Come si installa
 
-1. Vai alla pagina dell'[ultima versione](../../releases/latest).
-2. In fondo, sotto **Assets**, scarica **Capolinea-Alfa-0.1.1.zip**. Lascia stare i file "Source code": li aggiunge GitHub da solo e dentro non c'è il gioco.
-3. Fai clic destro sullo zip e scegli **Estrai tutto**. Non aprire il gioco da dentro lo zip.
-4. Apri **Capolinea.exe**.
+1. **Apri la pagina del gioco**, nella sezione [Releases](../../releases).
+2. **Scarica il file zip**. Scendi fino ad **Assets** e prendi il primo, **Capolinea-Alfa-0.1.1.zip**. Lascia stare i file "Source code": li aggiunge GitHub da solo e dentro non c'è il gioco.
+3. **Apri la cartella Download**: è lì che finisce il file.
+4. **Estrai tutto**. Fai clic con il tasto destro sul file, scegli **Estrai tutto** e poi premi **Estrai**. Non aprire il gioco da dentro lo zip.
+5. **Apri il gioco**. Fai doppio clic sulla cartella **Capolinea**, poi doppio clic su **Capolinea** (su alcuni PC si legge **Capolinea.exe**).
 
 **Se Windows mostra l'avviso "PC protetto da Windows"** è perché il gioco non ha una firma digitale, che si paga. Se l'hai scaricato da questa pagina, premi **Ulteriori informazioni** e poi **Esegui comunque**.
 
@@ -100,6 +101,7 @@ Li trovi anche nel gioco, in **Impostazioni > Comandi**. Con **H** apri il libre
 |---|---|
 | W A S D | Cammina |
 | Maiusc | Corri |
+| Clic sinistro | Risali in banchina dai binari |
 | T | Torcia, a piedi |
 | H | Libretto di istruzioni |
 | Pag ↑ ↓ | Sfoglia il libretto |
@@ -179,9 +181,9 @@ This is an alpha, so a test version: Line A from Battistini to Termini, 12 stati
 
 **How to install (Windows)**
 
-1. Open the [latest release](../../releases/latest) and download **Capolinea-Alfa-0.1.1.zip** under **Assets**. Ignore the "Source code" files: GitHub adds them automatically and the game isn't in there.
+1. Open the [latest release](../../releases) and download **Capolinea-Alfa-0.1.1.zip** under **Assets**. Ignore the "Source code" files: GitHub adds them automatically and the game isn't in there.
 2. Right-click the zip and choose **Extract All**.
-3. Open **Capolinea.exe**. The game isn't digitally signed, so Windows may show a warning. If you downloaded it from this page, click **More info**, then **Run anyway**.
+3. Open the **Capolinea** folder, then **Capolinea.exe**. The game isn't digitally signed, so Windows may show a warning. If you downloaded it from this page, click **More info**, then **Run anyway**.
 
 **Android:** coming soon, there's nothing to download yet. The [installation guide](ANDROID.md#english) is ready.
 
