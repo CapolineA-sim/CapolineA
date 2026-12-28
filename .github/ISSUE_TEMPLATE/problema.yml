@@ -1,5 +1,6 @@
-name: Segnala un problema
-description: Qualcosa non funziona nel gioco (you can write in English too)
+name: Segnala un problema (Windows)
+description: Qualcosa non funziona nella versione Windows (you can write in English too)
+labels: ["windows"]
 body:
   - type: markdown
     attributes:
@@ -22,7 +23,7 @@ body:
     attributes:
       label: Versione del gioco
       description: La trovi scritta nel menu.
-      placeholder: "Per esempio: 0.1.1"
+      placeholder: "Per esempio: 0.1.2"
     validations:
       required: true
   - type: input
@@ -34,4 +35,4 @@ body:
     id: registro
     attributes:
       label: Registro (facoltativo)
-      description: Nel gioco premi "Segnala un problema" e poi "Apri la cartella dei registri", e trascina qui il file più recente. Prima dacci un'occhiata, perché può contenere il tuo nome utente di Windows.
+      description: Nel gioco premi "Segnala un problema" e poi "Apri la cartella dei registri". Trascina qui il file più recente. Prima dacci un'occhiata, perché può contenere il tuo nome utente di Windows.

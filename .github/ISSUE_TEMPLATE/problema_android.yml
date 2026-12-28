@@ -1,0 +1,51 @@
+name: Segnala un problema (Android)
+description: Qualcosa non funziona nella versione Android (you can write in English too)
+labels: ["android"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Grazie per la segnalazione. Quello che scrivi qui lo vedono tutti, quindi non mettere dati personali.
+  - type: textarea
+    id: problema
+    attributes:
+      label: Che cosa è successo?
+      description: Racconta che cosa stavi facendo e che cosa hai visto. Per lo sfarfallio, indica se cambia con un altro profilo grafico e allega un breve video se puoi.
+    validations:
+      required: true
+  - type: input
+    id: stazione
+    attributes:
+      label: In quale stazione o tra quali stazioni?
+      placeholder: "Per esempio: tra Lepanto e Flaminio, oppure Manovra di Battistini"
+  - type: input
+    id: versione
+    attributes:
+      label: Versione del gioco
+      description: La trovi scritta nel menu.
+      placeholder: "Per esempio: 0.1"
+    validations:
+      required: true
+  - type: input
+    id: telefono
+    attributes:
+      label: Modello di telefono e versione di Android
+      description: Indica marca, modello e versione di Android del telefono.
+      placeholder: "Per esempio: Google Pixel 10, Android 16"
+    validations:
+      required: true
+  - type: dropdown
+    id: grafica
+    attributes:
+      label: Livello di grafica scelto
+      description: Lo trovi in Impostazioni > Schermo e suono > Grafica.
+      options:
+        - Media (predefinita)
+        - Alta
+        - Bassa
+        - Minima
+  - type: textarea
+    id: registro
+    attributes:
+      label: Registro (facoltativo)
+      description: Nel gioco premi "Segnala un problema" e poi "Copia il registro", quindi incolla qui il testo copiato. Prima di pubblicare, controlla il testo e rimuovi eventuali dati personali.
