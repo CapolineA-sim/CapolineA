@@ -1,53 +1,38 @@
-# CapolineA su Android
+# CapolineA per Android · Alfa 0.1
 
-> **In arrivo.** La versione Android non è ancora uscita: per ora si può scaricare solo quella per [Windows](README.md#windows). Questa guida è già pronta per quando arriverà.
+**È uscita la prima alfa di CapolineA per Android!** Porta la linea A di Roma sul telefono, da Battistini a Termini e ritorno. Sono 12 stazioni, con comandi touch e tre visuali.
 
-Quando esce la trovi solo nella pagina delle [versioni](../../releases). Se vedi un APK di CapolineA da un'altra parte, non installarlo.
+**Android 0.1 e Windows 0.1.2 seguono due numerazioni indipendenti.** Android parte da 0.1 perché è il primo rilascio su questa piattaforma. Il numero più basso non indica che sia indietro. Alcune funzioni, i comandi e i tempi degli aggiornamenti possono differire.
 
-## Perché compaiono degli avvisi
+In questa versione ho corretto un problema della **torcia**. Ora illumina anche i sedili nel salone passeggeri.
 
-Un APK è il file di installazione di un'app Android. Quando lo installi da fuori del Play Store, il telefono ti chiede più conferme: è normale e succede con qualsiasi app. Se invece un avviso dice che l'app è **dannosa**, fermati e [scrivimelo](../../issues).
+## Installazione
 
-## Come si installa
+1. Apri la [release Android 0.1](https://github.com/CapolineA-sim/CapolineA/releases/tag/android-v0.1) dal telefono. In **Assets** scarica **`CapolineA.apk`** (circa 205 MB). Lo ZIP di Windows e gli archivi “Source code” non servono.
+2. Apri il file. Se Android ti chiede il permesso di installare da questa origine, concedilo solo per questa installazione e revocalo al termine.
+3. Premi **Installa**. Se il dispositivo segnala una minaccia o blocca l’installazione, fermati e usa il modulo di segnalazione.
 
-I nomi delle voci possono cambiare un po' da un telefono all'altro.
+Serve un dispositivo Android con **Vulkan**. Come riferimento consiglio Android 10 o successivo, almeno 4 GB di RAM (meglio 6) e circa 450 MB liberi. Le prestazioni dipendono anche dal chip e dai driver.
 
-1. Dal telefono apri la pagina delle [versioni](../../releases) e, sotto **Assets**, scarica il file che finisce con **.apk**. Lo zip è per Windows.
-2. Se il browser avvisa che il file potrebbe essere dannoso, controlla di essere su questa pagina e conferma il download.
-3. Apri il file scaricato.
-4. La prima volta il telefono dice che non può installare app da questa origine. Premi **Impostazioni**, attiva **Consenti da questa origine** e torna indietro.
-5. Premi **Installa**.
-6. Se Google Play Protect propone di analizzare l'app, premi **Scansiona app** e aspetta che finisca.
-7. A installazione finita, torna nelle impostazioni e disattiva di nuovo **Consenti da questa origine**.
+## Stabilità e grafica
 
-## Se non si installa
+È un’alfa. Su Android ci sono molte combinazioni di schermi, chip e driver, e non ho potuto provarle tutte. Sul mio **Pixel 10** ho notato uno sfarfallio di pavimenti e altre superfici durante la marcia. Potrebbe non presentarsi su altri dispositivi. La causa è ancora da verificare.
 
-**Telefoni Samsung.** Il **Blocco automatico** può fermare le app che non vengono dagli store. Si trova in **Impostazioni > Sicurezza e privacy > Blocco automatico**. Disattivalo, installa il gioco e poi riattivalo subito.
+Apri **Impostazioni → Schermo e suono → Grafica**, scegli un profilo e premi **Applica**. Prova lo stesso tratto con due profili diversi.
 
-**Avviso sullo sviluppatore non verificato.** Da gennaio 2027 Google comincia a chiedere, un po' alla volta in tutti i Paesi, che chi fa le app sia registrato. Se il tuo telefono blocca il gioco per questo motivo:
+| Profilo | Quando usarlo |
+| --- | --- |
+| **Media** | Parti da qui. È il profilo predefinito, a risoluzione piena. |
+| **Alta** | Se noti bordi tremolanti, prova il filtro antialiasing più forte. Può richiedere più potenza. |
+| **Bassa** | Se il gioco va a scatti, riduce il dettaglio delle texture mantenendo la risoluzione piena. |
+| **Minima** | Per i telefoni più in difficoltà. La risoluzione 3D scende al 75% per lato e si perdono molti dettagli nelle stazioni e nel salone. È normale che la grafica peggiori sensibilmente. |
 
-1. Attiva le [opzioni sviluppatore](https://developer.android.com/studio/debug/dev-options?hl=it).
-2. Vai in **Impostazioni > Sistema > Opzioni sviluppatore** e attiva **Consenti app di sviluppatori non verificati**.
-3. Segui le istruzioni e aspetta 24 ore: è un'attesa decisa da Google e si fa una volta sola.
-4. Scegli di tenere il permesso attivo per sette giorni, apri di nuovo l'APK e premi **Installa comunque**.
+## Come segnalare un problema
 
-I passaggi aggiornati sono nella [guida di Google](https://support.google.com/android/answer/17588095?hl=it). Non farli mai perché te lo chiede qualcuno al telefono o in chat: è una truffa comune.
-
-**Se non ti va di cambiare queste impostazioni**, lascia perdere senza problemi: puoi giocare su Windows.
-
-## Requisiti
-
-Li scrivo quando l'avrò provato su telefoni veri.
-
----
+Nel menu scegli **Segnala un problema → Copia il registro → Apri la pagina delle segnalazioni**. Nel [modulo Android](https://github.com/CapolineA-sim/CapolineA/issues/new?template=problema_android.yml) indica telefono, versione di Android, profilo grafico e tratto della linea. Se puoi, allega un breve video. Le segnalazioni sono pubbliche, quindi controlla il registro prima di incollarlo e togli eventuali dati personali.
 
 ## English
 
-**Coming soon.** The Android version isn't out yet: only the [Windows](README.md#english) one can be downloaded for now. When it's ready, you'll find it only on the [releases](../../releases) page.
+Android alpha 0.1 is the first mobile release. Windows 0.1.2 follows a separate version history. Features may differ. Download **CapolineA.apk** from the [Android release](https://github.com/CapolineA-sim/CapolineA/releases/tag/android-v0.1) and open it on a Vulkan-capable Android device. The game is in Italian.
 
-1. On your phone, download the file ending in **.apk** under **Assets**. The zip is for Windows.
-2. Open it. If your phone blocks apps from this source, tap **Settings**, turn on **Allow from this source** and go back.
-3. Tap **Install**. If Google Play Protect offers to scan the app, let it.
-4. Turn **Allow from this source** off again.
-
-On Samsung phones, **Auto Blocker** may stop the installation: turn it off, install the game, then turn it back on. If your phone blocks the game because the developer isn't verified, follow [Google's guide](https://support.google.com/android/answer/17588095), which includes a one-time 24-hour wait. If a warning says the app is harmful, stop and [tell me](../../issues).
+The flashlight now lights up passenger seats. Surface flicker has been observed on a Pixel 10 and may vary by device. Try another graphics profile and press **Applica**. **Minima** significantly reduces detail. Use **Segnala un problema** in the game to report issues.
