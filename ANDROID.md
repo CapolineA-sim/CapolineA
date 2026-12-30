@@ -2,7 +2,7 @@
 
 **È uscita la prima alfa di CapolineA per Android!** Porta la linea A di Roma sul telefono, da Battistini a Termini e ritorno. Sono 12 stazioni, con comandi touch e tre visuali.
 
-**Android 0.1 e Windows 0.1.2 seguono due numerazioni indipendenti.** Android parte da 0.1 perché è il primo rilascio su questa piattaforma. Il numero più basso non indica che sia indietro. Alcune funzioni, i comandi e i tempi degli aggiornamenti possono differire.
+**Android 0.1 e Windows 0.1.3 seguono due numerazioni indipendenti.** Android parte da 0.1 perché è il primo rilascio su questa piattaforma. Il numero più basso non indica che sia indietro. Alcune funzioni, i comandi e i tempi degli aggiornamenti possono differire.
 
 In questa versione ho corretto un problema della **torcia**. Ora illumina anche i sedili nel salone passeggeri.
 
@@ -33,6 +33,6 @@ Nel menu scegli **Segnala un problema → Copia il registro → Apri la pagina d
 
 ## English
 
-Android alpha 0.1 is the first mobile release. Windows 0.1.2 follows a separate version history. Features may differ. Download **CapolineA.apk** from the [Android release](https://github.com/CapolineA-sim/CapolineA/releases/tag/android-v0.1) and open it on a Vulkan-capable Android device. The game is in Italian.
+Android alpha 0.1 is the first mobile release. Windows 0.1.3 follows a separate version history. Features may differ. Download **CapolineA.apk** from the [Android release](https://github.com/CapolineA-sim/CapolineA/releases/tag/android-v0.1) and open it on a Vulkan-capable Android device. The game is in Italian.
 
 The flashlight now lights up passenger seats. Surface flicker has been observed on a Pixel 10 and may vary by device. Try another graphics profile and press **Applica**. **Minima** significantly reduces detail. Use **Segnala un problema** in the game to report issues.
