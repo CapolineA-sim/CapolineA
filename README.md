@@ -8,9 +8,11 @@ Ti metti in cabina, parti, ti fermi in stazione, apri e chiudi le porte. E se vu
 
 ## Scarica CapolineA
 
+Il download principale è su **[itch.io](https://capolinea.itch.io/capolinea)**.
+
 | Piattaforma | Ultima versione | Installazione e segnalazioni |
 | --- | --- | --- |
-| **Android** | [Alfa 0.1 · APK](https://github.com/CapolineA-sim/CapolineA/releases/tag/android-v0.1) | [Guida Android](ANDROID.md) · [Segnala un problema Android](https://github.com/CapolineA-sim/CapolineA/issues/new?template=problema_android.yml) |
+| **Android** | [Alfa 0.2 · itch.io](https://capolinea.itch.io/capolinea) · [APK e novità](https://github.com/CapolineA-sim/CapolineA/releases/tag/android-v0.2) | [Guida Android](ANDROID.md) · [Segnala un problema Android](https://github.com/CapolineA-sim/CapolineA/issues/new?template=problema_android.yml) |
 | **Windows** | [Alfa 0.1.3 · Scarica ZIP](https://github.com/CapolineA-sim/CapolineA/releases/download/v0.1.3/Capolinea-Alfa-0.1.3.zip) · [Novità](https://github.com/CapolineA-sim/CapolineA/releases/tag/v0.1.3) | [Guida Windows](#windows) · [Segnala un problema Windows](https://github.com/CapolineA-sim/CapolineA/issues/new?template=problema.yml) |
 
 [Guarda le novità della 0.1.3](https://www.youtube.com/watch?v=IHMeFUuhqEE) · [Guarda il trailer](https://www.youtube.com/watch?v=L66JuKmwcQg) · [Guarda il gameplay](https://www.youtube.com/watch?v=V3LprWIK10k) · [Canale YouTube](https://www.youtube.com/@matteo93206) · [English](#english)
@@ -23,13 +25,13 @@ Per ora è un'alfa, cioè una versione di prova: qualcosa cambierà e le stazion
 - 12 stazioni: Battistini, Cornelia, Baldo degli Ubaldi, Valle Aurelia, Cipro, Ottaviano, Lepanto, Flaminio, Spagna, Barberini, Repubblica e Termini.
 - La guida dalla cabina, con le porte da aprire e chiudere a ogni fermata.
 - La possibilità di alzarsi e camminare sul treno e in banchina.
-- Su Windows, la modalità **Passeggero**: scegli stazione, direzione e orario, aspetti il treno in banchina, sali e viaggi.
-- Su Windows, il traffico dei treni gestiti dal computer. **Per ora c'è solo in modalità Passeggero**: da Macchinista sei l'unico treno in linea.
-- Su Windows, il gioco anche in inglese (**Impostazioni > Lingua / Language**). Cartelli e schermi restano in italiano.
+- La modalità **Passeggero**: scegli stazione, direzione e orario, aspetti il treno in banchina, sali e viaggi.
+- Il traffico dei treni gestiti dal computer. **Per ora c'è solo in modalità Passeggero**: da Macchinista sei l'unico treno in linea.
+- Il gioco anche in inglese (**Impostazioni > Lingua / Language**). Cartelli e schermi restano in italiano.
 - La partenza dalla banchina o dai binari di manovra dietro Battistini.
 - Livelli di grafica regolabili (su Windows: Alta, Media e Bassa; su Android: Minima, Bassa, Media e Alta).
 
-Due cose da sapere: le corse non si salvano, quindi se esci riparti da capo, e su Android i semafori sono sempre verdi. Su Windows diventano rossi quando il tratto davanti è occupato.
+Due cose da sapere: le corse non si salvano, quindi se esci riparti da capo, e i semafori diventano rossi quando il tratto davanti è occupato.
 L'alfa è gratis.
 
 ## Windows
@@ -56,36 +58,7 @@ Memoria e scheda video sono una stima prudente, non provata su un PC così. Per 
 
 ## Android
 
-**È uscita la prima alfa di CapolineA per Android!** Porta la linea A di Roma sul telefono, da Battistini a Termini e ritorno. Sono 12 stazioni, con comandi touch e tre visuali.
-
-**Android 0.1 e Windows 0.1.3 seguono due numerazioni indipendenti.** Android parte da 0.1 perché è il primo rilascio su questa piattaforma. Il numero più basso non indica che sia indietro. Alcune funzioni, i comandi e i tempi degli aggiornamenti possono differire.
-
-In questa versione ho corretto un problema della **torcia**. Ora illumina anche i sedili nel salone passeggeri.
-
-### Installazione
-
-1. Apri la [release Android 0.1](https://github.com/CapolineA-sim/CapolineA/releases/tag/android-v0.1) dal telefono. In **Assets** scarica **`CapolineA.apk`** (circa 205 MB). Lo ZIP di Windows e gli archivi “Source code” non servono.
-2. Apri il file. Se Android ti chiede il permesso di installare da questa origine, concedilo solo per questa installazione e revocalo al termine.
-3. Premi **Installa**. Se il dispositivo segnala una minaccia o blocca l’installazione, fermati e usa il modulo di segnalazione.
-
-Serve un dispositivo Android con **Vulkan**. Come riferimento consiglio Android 10 o successivo, almeno 4 GB di RAM (meglio 6) e circa 450 MB liberi. Le prestazioni dipendono anche dal chip e dai driver.
-
-### Stabilità e grafica
-
-È un’alfa. Su Android ci sono molte combinazioni di schermi, chip e driver, e non ho potuto provarle tutte. Sul mio **Pixel 10** ho notato uno sfarfallio di pavimenti e altre superfici durante la marcia. Potrebbe non presentarsi su altri dispositivi. La causa è ancora da verificare.
-
-Apri **Impostazioni → Schermo e suono → Grafica**, scegli un profilo e premi **Applica**. Prova lo stesso tratto con due profili diversi.
-
-| Profilo | Quando usarlo |
-| --- | --- |
-| **Media** | Parti da qui. È il profilo predefinito, a risoluzione piena. |
-| **Alta** | Se noti bordi tremolanti, prova il filtro antialiasing più forte. Può richiedere più potenza. |
-| **Bassa** | Se il gioco va a scatti, riduce il dettaglio delle texture mantenendo la risoluzione piena. |
-| **Minima** | Per i telefoni più in difficoltà. La risoluzione 3D scende al 75% per lato e si perdono molti dettagli nelle stazioni e nel salone. È normale che la grafica peggiori sensibilmente. |
-
-### Come segnalare un problema
-
-Nel menu scegli **Segnala un problema → Copia il registro → Apri la pagina delle segnalazioni**. Nel [modulo Android](https://github.com/CapolineA-sim/CapolineA/issues/new?template=problema_android.yml) indica telefono, versione di Android, profilo grafico e tratto della linea. Se puoi, allega un breve video. Le segnalazioni sono pubbliche, quindi controlla il registro prima di incollarlo e togli eventuali dati personali.
+**È uscita l'alfa 0.2 per Android**, con la modalità Passeggero, il traffico dei treni e l'inglese. Scaricala da [itch.io](https://capolinea.itch.io/capolinea); lo stesso APK è nella [release su GitHub](https://github.com/CapolineA-sim/CapolineA/releases/tag/android-v0.2). Requisiti, installazione e segnalazioni sono nella [guida Android](ANDROID.md).
 
 ## Come si comincia
 
@@ -159,19 +132,17 @@ I crediti completi sono nel gioco, in **Impostazioni > Crediti**.
 
 ## English
 
-Android alpha 0.1 is the first mobile release. Windows 0.1.3 follows a separate version history. Features may differ. Download **CapolineA.apk** from the [Android release](https://github.com/CapolineA-sim/CapolineA/releases/tag/android-v0.1) and open it on a Vulkan-capable Android device. The Android version is in Italian.
-
-The flashlight now lights up passenger seats. Surface flicker has been observed on a Pixel 10 and may vary by device. Try another graphics profile and press **Applica**. **Minima** significantly reduces detail. Use **Segnala un problema** in the game to report issues.
+The main download page is **[itch.io](https://capolinea.itch.io/capolinea)**. Android alpha 0.2 adds Passenger mode, train traffic and English; see the [Android guide](ANDROID.md#english). Windows and Android are numbered separately.
 
 CapolineA is a simulator where you drive the Rome Metro.
 You sit in the cab, set off, stop at the stations, and open and close the doors. You can also get up and walk around the train or the platform.
 This is an alpha, so a test version: Line A from Battistini to Termini, 12 stations, both directions. Things will change, and the stations don't match the real ones 100% yet. Runs are not saved. The alpha is free.
 
-**New on Windows (0.1.3):** ride as a passenger, with computer-driven trains (traffic is only available in Passenger mode for now; as a driver yours is the only train), signals that turn red, and an English language option (**Impostazioni → Lingua / Language**; signs and screens stay in Italian). **Controls are swapped: D accelerates, A brakes.** On Android signals are still always green and the game is in Italian.
+**New in Windows 0.1.3 and Android 0.2:** ride as a passenger, with computer-driven trains (traffic is only available in Passenger mode for now; as a driver yours is the only train), signals that turn red, and an English language option (**Impostazioni → Lingua / Language**; signs and screens stay in Italian). **Controls are swapped: D accelerates, A brakes.**
 
 **Windows:** 64-bit Windows 10 or 11, 8 GB of RAM, a graphics card with at least 4 GB of memory supporting DirectX 12 (level 12_0) or Vulkan, and ~550 MB free space. Open the [Windows release](https://github.com/CapolineA-sim/CapolineA/releases/tag/v0.1.3), download `Capolinea-Alfa-0.1.3.zip` under Assets (ignore "Source code"), extract all, and open `Capolinea.exe`.
 
-**Android:** Android phone with Vulkan support, 4+ GB RAM (6+ GB recommended), ~450 MB free space. Open the [Android release](https://github.com/CapolineA-sim/CapolineA/releases/tag/android-v0.1), download `CapolineA.apk` under Assets, and follow the [installation guide](ANDROID.md#english).
+**Android:** Android 8 or later and 3 GB of RAM; Android 10, Vulkan, 4 GB or more and ~400 MB free are recommended. Download from [itch.io](https://capolinea.itch.io/capolinea) or the [Android release](https://github.com/CapolineA-sim/CapolineA/releases/tag/android-v0.2), and follow the [installation guide](ANDROID.md#english).
 
 The game collects and sends no data, and you don't need the internet to play. Found a problem? Tell me in [Issues](https://github.com/CapolineA-sim/CapolineA/issues), in English too.
 I'm a university student and I work on this in my spare time, using AI a lot. I can't promise regular or quick updates, but I care about it and keep going whenever I can.
