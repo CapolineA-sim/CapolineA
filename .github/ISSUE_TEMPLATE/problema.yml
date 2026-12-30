@@ -23,7 +23,7 @@ body:
     attributes:
       label: Versione del gioco
       description: La trovi scritta nel menu.
-      placeholder: "Per esempio: 0.1.2"
+      placeholder: "Per esempio: 0.1.3"
     validations:
       required: true
   - type: input
