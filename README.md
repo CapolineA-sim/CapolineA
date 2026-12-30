@@ -13,7 +13,7 @@ Ti metti in cabina, parti, ti fermi in stazione, apri e chiudi le porte. E se vu
 | **Android** | [Alfa 0.1 · APK](https://github.com/CapolineA-sim/CapolineA/releases/tag/android-v0.1) | [Guida Android](ANDROID.md) · [Segnala un problema Android](https://github.com/CapolineA-sim/CapolineA/issues/new?template=problema_android.yml) |
 | **Windows** | [Alfa 0.1.3 · Scarica ZIP](https://github.com/CapolineA-sim/CapolineA/releases/download/v0.1.3/Capolinea-Alfa-0.1.3.zip) · [Novità](https://github.com/CapolineA-sim/CapolineA/releases/tag/v0.1.3) | [Guida Windows](#windows) · [Segnala un problema Windows](https://github.com/CapolineA-sim/CapolineA/issues/new?template=problema.yml) |
 
-[Guarda il trailer](https://www.youtube.com/watch?v=L66JuKmwcQg) · [Guarda il gameplay](https://www.youtube.com/watch?v=V3LprWIK10k) · [Canale YouTube](https://www.youtube.com/@matteo93206) · [English](#english)
+[Guarda le novità della 0.1.3](https://www.youtube.com/watch?v=IHMeFUuhqEE) · [Guarda il trailer](https://www.youtube.com/watch?v=L66JuKmwcQg) · [Guarda il gameplay](https://www.youtube.com/watch?v=V3LprWIK10k) · [Canale YouTube](https://www.youtube.com/@matteo93206) · [English](#english)
 
 ## Cosa c'è per ora
 
