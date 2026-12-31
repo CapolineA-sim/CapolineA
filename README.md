@@ -13,7 +13,8 @@ Il download principale è su **[itch.io](https://capolinea.itch.io/capolinea)**.
 | Piattaforma | Ultima versione | Installazione e segnalazioni |
 | --- | --- | --- |
 | **Android** | [Alfa 0.2 · itch.io](https://capolinea.itch.io/capolinea) · [APK e novità](https://github.com/CapolineA-sim/CapolineA/releases/tag/android-v0.2) | [Guida Android](ANDROID.md) · [Segnala un problema Android](https://github.com/CapolineA-sim/CapolineA/issues/new?template=problema_android.yml) |
-| **Windows** | [Alfa 0.1.3 · Scarica ZIP](https://github.com/CapolineA-sim/CapolineA/releases/download/v0.1.3/Capolinea-Alfa-0.1.3.zip) · [Novità](https://github.com/CapolineA-sim/CapolineA/releases/tag/v0.1.3) | [Guida Windows](#windows) · [Segnala un problema Windows](https://github.com/CapolineA-sim/CapolineA/issues/new?template=problema.yml) |
+| **Windows** | [Alfa 0.1.4 · Scarica ZIP](https://github.com/CapolineA-sim/CapolineA/releases/download/v0.1.4/Capolinea-Alfa-0.1.4.zip) · [Novità](https://github.com/CapolineA-sim/CapolineA/releases/tag/v0.1.4) | [Guida Windows](#windows) · [Segnala un problema Windows](https://github.com/CapolineA-sim/CapolineA/issues/new?template=problema.yml) |
+| **Mac** | [![Scarica per Mac](https://img.shields.io/badge/Scarica_per_Mac-itch.io-fa5c5c?style=for-the-badge&logo=apple&logoColor=white)](https://capolinea.itch.io/capolinea) | Alfa 0.1.4, non ancora provata su un Mac. [Segnala un problema](https://github.com/CapolineA-sim/CapolineA/issues) |
 
 [Guarda le novità della 0.1.3](https://www.youtube.com/watch?v=IHMeFUuhqEE) · [Guarda il trailer](https://www.youtube.com/watch?v=L66JuKmwcQg) · [Guarda il gameplay](https://www.youtube.com/watch?v=V3LprWIK10k) · [Canale YouTube](https://www.youtube.com/@matteo93206) · [English](#english)
 
@@ -38,8 +39,8 @@ L'alfa è gratis.
 
 ### Come si installa
 
-1. Apri la pagina del gioco, nella sezione [Releases](https://github.com/CapolineA-sim/CapolineA/releases/tag/v0.1.3).
-2. Scarica il file zip. Scendi fino ad **Assets** e prendi `Capolinea-Alfa-0.1.3.zip`. Lascia stare i file "Source code": li aggiunge GitHub da solo e dentro non c'è il gioco.
+1. Apri la pagina del gioco, nella sezione [Releases](https://github.com/CapolineA-sim/CapolineA/releases/tag/v0.1.4).
+2. Scarica il file zip. Scendi fino ad **Assets** e prendi `Capolinea-Alfa-0.1.4.zip`. Lascia stare i file "Source code": li aggiunge GitHub da solo e dentro non c'è il gioco.
 3. Apri la cartella **Download**: è lì che finisce il file.
 4. Estrai tutto. Fai clic con il tasto destro sul file, scegli **Estrai tutto** e poi premi **Estrai**. Non aprire il gioco da dentro lo zip.
 5. Apri il gioco. Fai doppio clic sulla cartella `Capolinea`, poi doppio clic su `Capolinea` (su alcuni PC si legge `Capolinea.exe`).
@@ -52,7 +53,7 @@ Per toglierlo basta cancellare la cartella.
 - Windows 10 o 11 a 64 bit
 - Scheda video: compatibile con DirectX 12 (livello 12_0) o Vulkan, con almeno 4 GB di memoria
 - Memoria: 8 GB di RAM
-- Spazio su disco: circa 550 MB liberi, contando lo zip (166 MiB da scaricare)
+- Spazio su disco: circa 550 MB liberi, contando lo zip (164 MiB da scaricare)
 
 Memoria e scheda video sono una stima prudente, non provata su un PC così. Per ora l'ho provato solo su Windows 11, con una Radeon RX 6700 XT e 16 GB di RAM. Su computer meno potenti non so ancora come va: se lo provi, fammelo sapere. Se va a scatti, abbassa la grafica in **Impostazioni > Schermo e suono**: alleggerisce il lavoro della scheda video, ma la memoria usata resta quasi uguale.
 
@@ -140,7 +141,9 @@ This is an alpha, so a test version: Line A from Battistini to Termini, 12 stati
 
 **New in Windows 0.1.3 and Android 0.2:** ride as a passenger, with computer-driven trains (traffic is only available in Passenger mode for now; as a driver yours is the only train), signals that turn red, and an English language option (**Impostazioni → Lingua / Language**; signs and screens stay in Italian). **Controls are swapped: D accelerates, A brakes.**
 
-**Windows:** 64-bit Windows 10 or 11, 8 GB of RAM, a graphics card with at least 4 GB of memory supporting DirectX 12 (level 12_0) or Vulkan, and ~550 MB free space. Open the [Windows release](https://github.com/CapolineA-sim/CapolineA/releases/tag/v0.1.3), download `Capolinea-Alfa-0.1.3.zip` under Assets (ignore "Source code"), extract all, and open `Capolinea.exe`.
+**Windows:** 64-bit Windows 10 or 11, 8 GB of RAM, a graphics card with at least 4 GB of memory supporting DirectX 12 (level 12_0) or Vulkan, and ~550 MB free space. Open the [Windows release](https://github.com/CapolineA-sim/CapolineA/releases/tag/v0.1.4), download `Capolinea-Alfa-0.1.4.zip` under Assets (ignore "Source code"), extract all, and open `Capolinea.exe`.
+
+**Mac:** [Download for Mac on itch.io](https://capolinea.itch.io/capolinea) (alpha 0.1.4; Apple silicon with macOS 13+ or Intel with macOS 11+). Not tested on a Mac yet.
 
 **Android:** Android 8 or later and 3 GB of RAM; Android 10, Vulkan, 4 GB or more and ~400 MB free are recommended. Download from [itch.io](https://capolinea.itch.io/capolinea) or the [Android release](https://github.com/CapolineA-sim/CapolineA/releases/tag/android-v0.2), and follow the [installation guide](ANDROID.md#english).
 
